@@ -20,9 +20,11 @@
 ```
 Correct my English and explain my mistakes in Russian. Then give me a more natural version for an American business owner: "[ваш текст]"
 ```
+🇷🇺 *Исправь мой английский и объясни ошибки на русском. Потом дай более естественный вариант для американского владельца бизнеса: «[ваш текст]»*
 ```
 Let's practice a sales call. You are the owner of a med spa in Dallas who tried Facebook ads before and was disappointed. I'm a Meta Ads freelancer. Ask me tough questions, one at a time. After 10 questions, give me feedback on my English and my answers.
 ```
+🇷🇺 *Давай потренируем созвон-продажу. Ты — владелец медспа в Далласе, который уже пробовал рекламу в Facebook и разочаровался. Я — фрилансер по Meta Ads. Задавай мне сложные вопросы по одному. После 10 вопросов дай оценку моему английскому и моим ответам.*
 ```
 Дай мне 10 новых английских слов и фраз для общения с клиентами по рекламе, с переводом и примером предложения. Потом проверь меня.
 ```

@@ -36,37 +36,40 @@
 
 **Если хук плохой — остальное никто не увидит.** Делайте 3–5 разных хуков для одного видео.
 
-### 30 шаблонов хуков на английском
-1. "Stop scrolling if you're a homeowner in [City]."
-2. "Your roof might be leaking and you don't even know it."
-3. "Here's why [City] homeowners are switching to…"
-4. "I tried [product] for 30 days. Here's what happened."
-5. "3 mistakes that cost you money when [action]."
-6. "Don't call a plumber until you watch this."
-7. "This is the #1 reason your [problem]."
-8. "We fixed this [problem] in just 2 hours."
-9. "POV: you finally found a dentist who doesn't hurt."
-10. "If you live in [City], you need to see this."
-11. "Nobody talks about this, but…"
-12. "Is your [thing] doing this? (Watch before it gets worse)"
-13. "I wish I knew this before I [action]."
-14. "Here's what $[price] gets you at [Business]."
-15. "Rate this transformation from 1 to 10."
-16. "Our customers keep asking us this question…"
-17. "The cheapest way to [result] in [City]."
-18. "We're giving away free [inspections/consultations] this month."
-19. "Watch this before you buy [product]."
-20. "This [product] sold out 3 times. Here's why."
-21. "Before vs after — [time] of work."
-22. "Things I'd never do as a [profession]."
-23. "You're [doing X] wrong. Here's the right way."
-24. "Get [result] without [pain]."
-25. "Why is everyone in [City] talking about [Business]?"
-26. "My client was quoted $10,000. We did it for $4,500."
-27. "5 signs you need a new [thing]."
-28. "The truth about [industry] that nobody tells you."
-29. "Is it worth it? Honest review of [product]."
-30. "Last chance: [offer] ends [day]."
+### 30 шаблонов хуков на английском (с переводом)
+
+| # | English | Перевод |
+|---|---|---|
+| 1 | Stop scrolling if you're a homeowner in [City]. | Остановитесь, если у вас свой дом в [город]. |
+| 2 | Your roof might be leaking and you don't even know it. | Ваша крыша может протекать, а вы даже не знаете. |
+| 3 | Here's why [City] homeowners are switching to… | Вот почему владельцы домов в [город] переходят на… |
+| 4 | I tried [product] for 30 days. Here's what happened. | Я пользовался [продукт] 30 дней. Вот что произошло. |
+| 5 | 3 mistakes that cost you money when [action]. | 3 ошибки, которые стоят вам денег, когда вы [действие]. |
+| 6 | Don't call a plumber until you watch this. | Не звоните сантехнику, пока не посмотрите это. |
+| 7 | This is the #1 reason your [problem]. | Это причина №1, почему у вас [проблема]. |
+| 8 | We fixed this [problem] in just 2 hours. | Мы исправили эту [проблему] всего за 2 часа. |
+| 9 | POV: you finally found a dentist who doesn't hurt. | Представьте: вы наконец нашли стоматолога, у которого не больно. |
+| 10 | If you live in [City], you need to see this. | Если вы живёте в [город], вам нужно это увидеть. |
+| 11 | Nobody talks about this, but… | Об этом никто не говорит, но… |
+| 12 | Is your [thing] doing this? (Watch before it gets worse) | Ваш [предмет] делает так? (Посмотрите, пока не стало хуже) |
+| 13 | I wish I knew this before I [action]. | Жаль, что я не знал этого до того, как [действие]. |
+| 14 | Here's what $[price] gets you at [Business]. | Вот что вы получаете за $[цена] в [бизнес]. |
+| 15 | Rate this transformation from 1 to 10. | Оцените это преображение от 1 до 10. |
+| 16 | Our customers keep asking us this question… | Наши клиенты постоянно задают нам этот вопрос… |
+| 17 | The cheapest way to [result] in [City]. | Самый дешёвый способ [результат] в [город]. |
+| 18 | We're giving away free [inspections/consultations] this month. | В этом месяце мы проводим бесплатные [осмотры/консультации]. |
+| 19 | Watch this before you buy [product]. | Посмотрите это, прежде чем покупать [продукт]. |
+| 20 | This [product] sold out 3 times. Here's why. | Этот [продукт] раскупали 3 раза. Вот почему. |
+| 21 | Before vs after — [time] of work. | До и после — [время] работы. |
+| 22 | Things I'd never do as a [profession]. | Чего я никогда не сделаю как [профессия]. |
+| 23 | You're [doing X] wrong. Here's the right way. | Вы неправильно [делаете X]. Вот как правильно. |
+| 24 | Get [result] without [pain]. | Получите [результат] без [неприятности]. |
+| 25 | Why is everyone in [City] talking about [Business]? | Почему все в [город] говорят о [бизнес]? |
+| 26 | My client was quoted $10,000. We did it for $4,500. | Моему клиенту насчитали $10 000. Мы сделали за $4 500. |
+| 27 | 5 signs you need a new [thing]. | 5 признаков, что вам нужен новый [предмет]. |
+| 28 | The truth about [industry] that nobody tells you. | Правда о [отрасль], которую вам никто не скажет. |
+| 29 | Is it worth it? Honest review of [product]. | Стоит ли оно того? Честный обзор [продукт]. |
+| 30 | Last chance: [offer] ends [day]. | Последний шанс: [предложение] заканчивается [день]. |
 
 ---
 
@@ -95,12 +98,28 @@
 >
 > 👉 Tap "Get Quote" — we'll call you within 1 hour.
 
+🇷🇺 **Перевод:**
+> 🏠 Заметили пятна от воды на потолке?
+>
+> Небольшая протечка крыши сегодня может превратиться в плесень, гниль и ремонт за $15 000 в следующем году.
+>
+> [Компания] предлагает БЕСПЛАТНЫЙ осмотр крыши по 21 пункту для владельцев домов в Остине. С лицензией и страховкой, 4,9★ на основе 300+ отзывов в Google.
+>
+> 👉 Нажмите «Получить расчёт» — мы перезвоним в течение 1 часа.
+
 ### Пример (отзыв) для стоматологии
 > "I haven't smiled in photos for 10 years. Now I can't stop." — Maria, Dallas
 >
 > Get your FREE smile consultation + 3D scan at [Clinic]. Flexible payment plans from $99/month.
 >
 > 📅 Limited spots this month — book below.
+
+🇷🇺 **Перевод:**
+> «Я 10 лет не улыбалась на фотографиях. А теперь не могу перестать.» — Мария, Даллас
+>
+> Получите БЕСПЛАТНУЮ консультацию по улыбке + 3D-сканирование в [клиника]. Гибкая рассрочка от $99 в месяц.
+>
+> 📅 Количество мест в этом месяце ограничено — записывайтесь ниже.
 
 ### Пример для интернет-магазина
 > Your back will thank you. 🙌
@@ -111,6 +130,16 @@
 > ✅ 12,000+ happy sleepers
 >
 > Try it risk-free today 👇
+
+🇷🇺 **Перевод:**
+> Ваша спина скажет вам спасибо. 🙌
+>
+> Эргономичная подушка [продукт] разработана физиотерапевтами, чтобы поддерживать шею всю ночь.
+> ✅ 30 ночей бесплатного пробного периода
+> ✅ Бесплатная доставка по США
+> ✅ Более 12 000 довольных покупателей
+>
+> Попробуйте сегодня без риска 👇
 
 ---
 
@@ -130,15 +159,15 @@
 ### Офферы, которые работают в популярных нишах США
 | Ниша | Оффер |
 |---|---|
-| Стоматология | Free consultation + X-ray / New patient special $99 / Invisalign $X off |
-| Кровля | Free roof inspection / Insurance claim help |
-| HVAC | $79 AC tune-up / Free estimate on new system |
-| Клининг | First cleaning 50% off / $X for 2 hours |
-| Медспа (ботокс и т.д.) | $X per unit for new clients |
-| Фитнес | 7-day free pass / $1 first week |
-| Солнечные панели | Free savings report |
-| Юристы (травмы) | Free case review, no fee unless we win |
-| Магазин | Free shipping / Bundle discount / Free gift |
+| Стоматология | Free consultation + X-ray / New patient special $99 / Invisalign $X off — *бесплатная консультация + снимок / спецпредложение для новых пациентов $99 / скидка $X на Invisalign* |
+| Кровля | Free roof inspection / Insurance claim help — *бесплатный осмотр крыши / помощь со страховым случаем* |
+| HVAC | $79 AC tune-up / Free estimate on new system — *обслуживание кондиционера за $79 / бесплатный расчёт новой системы* |
+| Клининг | First cleaning 50% off / $X for 2 hours — *первая уборка −50% / $X за 2 часа* |
+| Медспа (ботокс и т.д.) | $X per unit for new clients — *$X за единицу для новых клиентов* |
+| Фитнес | 7-day free pass / $1 first week — *7 дней бесплатно / первая неделя за $1* |
+| Солнечные панели | Free savings report — *бесплатный расчёт экономии* |
+| Юристы (травмы) | Free case review, no fee unless we win — *бесплатный разбор дела, оплата только при выигрыше* |
+| Магазин | Free shipping / Bundle discount / Free gift — *бесплатная доставка / скидка на набор / подарок* |
 
 ---
 
@@ -164,11 +193,11 @@
 ## 7. Сценарий UGC-видео (шаблон на 30 сек)
 
 ```
-0–3 сек  ХУК:    "I was so tired of [проблема]..."
+0–3 сек  ХУК:    "I was so tired of [проблема]..."  (Я так устал(а) от [проблема]...)
 3–10 сек ПРОБЛЕМА: показать боль, эмоцию
 10–20 сек РЕШЕНИЕ: показать продукт в использовании, 2–3 выгоды
-20–27 сек ДОКАЗАТЕЛЬСТВО: результат / "it's been 2 weeks and..."
-27–30 сек ПРИЗЫВ: "Link below — they have [offer] right now."
+20–27 сек ДОКАЗАТЕЛЬСТВО: результат / "it's been 2 weeks and..." (прошло 2 недели, и...)
+27–30 сек ПРИЗЫВ: "Link below — they have [offer] right now." (Ссылка ниже — у них сейчас [предложение])
 ```
 
 **Где брать UGC-креаторов (для клиентов):** Billo, Insense, Upwork, Fiverr (ищите "UGC creator"), TikTok Creator Marketplace. Цена: $50–250 за видео.

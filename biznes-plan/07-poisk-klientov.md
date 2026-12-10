@@ -31,7 +31,7 @@
 ## Регистрация и профиль
 1. Зарегистрируйтесь с **реальными данными** (имя, фото, документы). Upwork проверяет личность (ID verification) — нужен паспорт.
 2. Профиль может проверяться модераторами, иногда не принимают с первого раза — дополните и подайте снова.
-3. **Заголовок (title):** конкретно. Плохо: "Digital Marketer". Хорошо: **"Meta Ads Expert for Med Spas | Facebook & Instagram Ads That Book Clients"**.
+3. **Заголовок (title):** конкретно. Плохо: "Digital Marketer". Хорошо: **"Meta Ads Expert for Med Spas | Facebook & Instagram Ads That Book Clients"** *(Эксперт по Meta Ads для медспа | Реклама в Facebook и Instagram, которая приводит записи клиентов)*.
 4. **Описание:** первые 2 строки — самые важные (видны в поиске). Пишите о результатах для клиента, а не о себе. Текст — в файле 08.
 5. **Фото:** профессиональное, лицо крупно, улыбка, однотонный фон.
 6. **Ставка:** старт $15–25/час (потом поднимать до $40–80+).
@@ -60,14 +60,14 @@
 4. **Вопрос** — чтобы ему было легко ответить.
 5. Коротко! 80–150 слов.
 
-❌ Плохо: "Dear Sir, I am expert in Facebook ads with 5 years experience. I can do your job. Please hire me."
+❌ Плохо: "Dear Sir, I am expert in Facebook ads with 5 years experience. I can do your job. Please hire me." *(Уважаемый сэр, я эксперт по рекламе Facebook с 5-летним опытом. Я могу сделать вашу работу. Пожалуйста, наймите меня.)* — шаблонно, про себя, а не про клиента.
 ✅ Хорошо: шаблоны в файле 08.
 
 ## Первые отзывы на Upwork
 - Первые 1–3 контракта берите **дешевле** (даже $50–150 за небольшие задачи: аудит кабинета, установка пикселя, настройка одной кампании).
 - Сделайте их **идеально** и попросите 5-звёздочный отзыв.
 - **Job Success Score** и отзывы → ваша статистика растёт → больше приглашений.
-- Ищите небольшие задачи: "fix pixel", "audit my ad account", "set up conversion tracking", "create ad creatives" — их легче получить новичку.
+- Ищите небольшие задачи: "fix pixel" *(исправить пиксель)*, "audit my ad account" *(аудит рекламного аккаунта)*, "set up conversion tracking" *(настроить отслеживание конверсий)*, "create ad creatives" *(сделать креативы)* — их легче получить новичку.
 
 ## Специализированные профили
 На Upwork можно сделать **специализированные профили** под разные услуги (например, «Meta Ads» и «Google Ads»). Используйте, когда освоите оба.
@@ -79,10 +79,10 @@
 - Вы создаёте **гиг (gig)** — готовую услугу с ценой. Клиенты находят вас сами.
 - Комиссия Fiverr — 20%.
 - Пакеты: **Basic / Standard / Premium.** Пример:
-  - Basic $50: аудит рекламного аккаунта + видео-отчёт.
+  - Basic (базовый) $50: аудит рекламного аккаунта + видео-отчёт.
   - Standard $150: настройка 1 кампании + 3 креатива + пиксель.
   - Premium $350: полная настройка + 6 креативов + 14 дней сопровождения.
-- Хорошие фото/обложки гигов, ключевые слова в названии: "I will set up and manage Facebook ads for your Shopify store".
+- Хорошие фото/обложки гигов, ключевые слова в названии: "I will set up and manage Facebook ads for your Shopify store" *(Я настрою и буду вести рекламу Facebook для вашего Shopify-магазина)*.
 - Будьте онлайн, отвечайте быстро (Response time важен для рейтинга).
 - Текст гига — в файле 08.
 
@@ -91,8 +91,8 @@
 # 3. LINKEDIN
 
 ## Профиль (на английском)
-- **Фото** — профессиональное. **Баннер** — с вашим предложением (сделайте в Canva): "Meta Ads for Med Spas | More bookings, less wasted spend".
-- **Headline:** "I help med spas in the US get 30–60 new clients/month with Meta Ads | Meta & Google Ads Specialist".
+- **Фото** — профессиональное. **Баннер** — с вашим предложением (сделайте в Canva): "Meta Ads for Med Spas | More bookings, less wasted spend" *(Meta Ads для медспа | Больше записей, меньше слитого бюджета)*.
+- **Headline:** "I help med spas in the US get 30–60 new clients/month with Meta Ads | Meta & Google Ads Specialist" *(Помогаю медспа в США получать 30–60 новых клиентов в месяц с помощью Meta Ads | Специалист по Meta и Google Ads)*.
 - **About:** текст в файле 08.
 - **Featured:** кейсы, сайт-портфолио, ссылка на запись созвона.
 - **Experience:** "Freelance Meta Ads Specialist" + проекты.
@@ -107,11 +107,13 @@
 5. Комментируйте посты владельцев бизнеса из ниши — полезно и по делу.
 
 ## Идеи постов (на английском, используйте ИИ для текста)
-- "3 mistakes I see in 90% of med spa Facebook ads"
-- "We spent $1,200 on ads for a client. Here's what happened (with numbers)"
-- "Why your Facebook leads are 'bad' (it's usually not the ads)"
-- "The exact ad that brought 47 bookings last month"
-- "How much should a med spa spend on Meta ads?"
+| English | Перевод |
+|---|---|
+| 3 mistakes I see in 90% of med spa Facebook ads | 3 ошибки, которые я вижу в 90% рекламы медспа в Facebook |
+| We spent $1,200 on ads for a client. Here's what happened (with numbers) | Мы потратили $1 200 на рекламу клиента. Вот что получилось (с цифрами) |
+| Why your Facebook leads are 'bad' (it's usually not the ads) | Почему ваши заявки из Facebook «плохие» (обычно дело не в рекламе) |
+| The exact ad that brought 47 bookings last month | Та самая реклама, которая принесла 47 записей в прошлом месяце |
+| How much should a med spa spend on Meta ads? | Сколько медспа стоит тратить на рекламу Meta? |
 - Разбор рекламы известного бренда.
 
 ---
@@ -148,7 +150,7 @@
 - **Коротко:** 50–120 слов. Читается за 20 секунд с телефона.
 - **Персонализация:** первая строка — про ИХ бизнес (что вы заметили).
 - **Одна идея / одна выгода.**
-- **Мягкий призыв:** вопрос, а не «купите». "Worth a quick chat?" / "Want me to send a 2-min video with ideas?"
+- **Мягкий призыв:** вопрос, а не «купите». "Worth a quick chat?" *(Стоит коротко пообщаться?)* / "Want me to send a 2-min video with ideas?" *(Прислать 2-минутное видео с идеями?)*
 - **Без ссылок и картинок в первом письме** (хуже доставляемость).
 - **Цепочка:** 1 письмо + 2–3 напоминания (follow-up) через 2–4 дня. **Большинство ответов приходит на 2–3 письмо.**
 
@@ -172,7 +174,7 @@
 **Как найти:**
 - LinkedIn: поиск "marketing agency owner" / "agency founder" + "Facebook ads".
 - Clutch.co, Agency Vista — списки агентств.
-- Upwork: заказы от агентств ("we're an agency looking for a media buyer").
+- Upwork: заказы от агентств ("we're an agency looking for a media buyer" — *«мы агентство и ищем медиабаера»*).
 - Facebook-группы для владельцев агентств.
 
 **Предложение:** «Я — опытный медиабаер, работаю под вашим брендом за фиксированную плату $X за клиента в месяц, вы можете брать больше клиентов без найма». (Шаблон в файле 08.)
@@ -191,7 +193,7 @@
 | **We Work Remotely, Remote OK, Remotive** | Международные удалённые вакансии |
 | **OnlineJobs.ph-подобные площадки и Wellfound (стартапы)** | Стартапы |
 
-Ищите: "Media Buyer", "Paid Social Specialist", "Performance Marketing Specialist", "Meta Ads Manager", "PPC Specialist".
+Ищите: "Media Buyer" *(медиабаер)*, "Paid Social Specialist" *(специалист по платной рекламе в соцсетях)*, "Performance Marketing Specialist" *(специалист по performance-маркетингу)*, "Meta Ads Manager" *(менеджер Meta Ads)*, "PPC Specialist" *(специалист по рекламе с оплатой за клик)*.
 Зарплата для junior/middle удалённо: примерно $800–3 000/мес. Опыт в агентстве — отличная школа перед своим делом.
 
 ---
@@ -205,7 +207,7 @@
 ---
 
 # 8. РЕКОМЕНДАЦИИ (самые дорогие и лёгкие клиенты)
-- Каждый довольный клиент: «Do you know other business owners who might need help with ads? I'd be grateful for an intro.»
+- Каждый довольный клиент: «Do you know other business owners who might need help with ads? I'd be grateful for an intro.» *(Знаете ли вы других владельцев бизнеса, которым может понадобиться помощь с рекламой? Буду благодарен за знакомство.)*
 - Предлагайте бонус за рекомендацию: месяц со скидкой 20–50% или $200–500 за каждого приведённого клиента.
 
 ---

@@ -45,7 +45,7 @@
 1. **Трекинг конверсий:** звонки (с объявлений и с сайта), отправка формы. Через Google Tag Manager + GA4 или тег Google Ads.
 2. Новая кампания → цель «Leads» → тип **Search**.
 3. Сети: **отключите Display Network** (КМС) в поисковой кампании. Search partners — по ситуации (на старте лучше выключить).
-4. Гео: город/радиус. Опция **«Presence: People in or regularly in your targeted locations»** (только люди, которые находятся в регионе) — не «interested in».
+4. Гео: город/радиус. Опция **«Presence: People in or regularly in your targeted locations»** *(«Присутствие: люди, которые находятся или регулярно бывают в выбранных местах»)* (только люди, которые находятся в регионе) — не «interested in».
 5. Расписание — по часам работы бизнеса (если заявки обрабатываются только днём).
 6. Ставки: на старте — **Maximize clicks** с ограничением CPC или **Manual CPC**; когда 15–30+ конверсий в месяц — **Maximize conversions**, потом **Target CPA**.
 7. Группы объявлений: 1 группа = 1 услуга (например: «Roof repair», «Roof replacement», «Emergency roof leak»). 5–15 ключевых слов в каждой.
@@ -54,14 +54,16 @@
 10. Бюджет: минимум ~10–20 кликов в день, чтобы было что анализировать.
 
 ### Пример заголовков для «roof repair Austin»
-- Roof Repair in Austin, TX
-- Free Roof Inspection Today
-- Licensed & Insured Roofers
-- 24/7 Emergency Leak Repair
-- 4.9★ From 300+ Reviews
-- Get a Quote in 24 Hours
-- Family-Owned Since 2005
-- Financing Available
+| English | Перевод |
+|---|---|
+| Roof Repair in Austin, TX | Ремонт крыш в Остине, Техас |
+| Free Roof Inspection Today | Бесплатный осмотр крыши сегодня |
+| Licensed & Insured Roofers | Кровельщики с лицензией и страховкой |
+| 24/7 Emergency Leak Repair | Срочный ремонт протечек 24/7 |
+| 4.9★ From 300+ Reviews | 4,9★ на основе 300+ отзывов |
+| Get a Quote in 24 Hours | Расчёт стоимости за 24 часа |
+| Family-Owned Since 2005 | Семейный бизнес с 2005 года |
+| Financing Available | Есть рассрочка |
 
 ## 6. Важные метрики Google
 - **Impression share (Доля показов)** — какую долю возможных показов вы получаете. Низкая из-за бюджета → бюджет мал; из-за рейтинга → низкие ставки/качество.

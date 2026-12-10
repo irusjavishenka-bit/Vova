@@ -11,7 +11,7 @@
 |---|---|---|
 | 10 | Новые слова (10 в день) | Anki / Quizlet / Duolingo / тетрадь. Слова из словаря ниже |
 | 20 | Слушание | YouTube на английском про рекламу (Ben Heath и др.), подкасты, сериалы с английскими субтитрами |
-| 15 | Письмо | Писать 5–10 предложений о своей работе; проверять в ИИ: "Correct my English and explain mistakes" |
+| 15 | Письмо | Писать 5–10 предложений о своей работе; проверять в ИИ: "Correct my English and explain mistakes" *(исправь мой английский и объясни ошибки)* |
 | 15 | Говорение | Повторять за видео вслух (shadowing), говорить с ИИ голосом, разговорный клуб, преподаватель на italki/Preply (1–2 раза в неделю) |
 
 **Совет:** в репозитории уже есть ваше приложение для изучения английского (файлы `index.html`, `stories.js`) — используйте его для чтения и слов.
@@ -165,21 +165,25 @@
 ---
 
 ## 5. Подготовьте ответы на эти 15 вопросов (напишите и выучите)
-1. Tell me about yourself.
-2. How long have you been running ads?
-3. What results have you gotten for clients like me?
-4. How would you approach my account?
-5. What budget do you recommend?
-6. How soon will I see results?
-7. How do you report on results?
-8. How often will we communicate?
-9. What do you need from me to get started?
-10. What's your pricing?
-11. Do you make the creatives yourself?
-12. Have you worked with [my industry] before?
-13. What happens if the ads don't work?
-14. Why should I hire you instead of an agency?
-15. Where are you located / what's your time zone?
+| # | Вопрос клиента | Перевод |
+|---|---|---|
+| 1 | Tell me about yourself. | Расскажите о себе. |
+| 2 | How long have you been running ads? | Как давно вы занимаетесь рекламой? |
+| 3 | What results have you gotten for clients like me? | Каких результатов вы добились для клиентов, похожих на меня? |
+| 4 | How would you approach my account? | Как бы вы работали с моим аккаунтом? |
+| 5 | What budget do you recommend? | Какой бюджет вы рекомендуете? |
+| 6 | How soon will I see results? | Как скоро я увижу результаты? |
+| 7 | How do you report on results? | Как вы отчитываетесь о результатах? |
+| 8 | How often will we communicate? | Как часто мы будем на связи? |
+| 9 | What do you need from me to get started? | Что вам нужно от меня, чтобы начать? |
+| 10 | What's your pricing? | Сколько стоят ваши услуги? |
+| 11 | Do you make the creatives yourself? | Вы сами делаете креативы? |
+| 12 | Have you worked with [my industry] before? | Вы раньше работали с [моя отрасль]? |
+| 13 | What happens if the ads don't work? | Что будет, если реклама не сработает? |
+| 14 | Why should I hire you instead of an agency? | Почему мне нанять вас, а не агентство? |
+| 15 | Where are you located / what's your time zone? | Где вы находитесь / какой у вас часовой пояс? |
 
 **Пример ответа на №1:**
 > "Sure! My name is Ivan, I'm a Meta Ads specialist from Ukraine. I help [dental clinics / e-commerce brands] get more [patients / sales] with Facebook and Instagram ads. For example, for one of my clients, a dental clinic, we generated 85 leads at $14 each in the first month. I focus on testing creatives every week and I send clear weekly reports, so you always know where your money goes."
+
+🇷🇺 **Перевод:** «Конечно! Меня зовут Иван, я специалист по Meta Ads из Украины. Я помогаю [стоматологиям / интернет-магазинам] получать больше [пациентов / продаж] с помощью рекламы в Facebook и Instagram. Например, для одного из моих клиентов, стоматологической клиники, мы получили 85 заявок по $14 в первый месяц. Я каждую неделю тестирую креативы и присылаю понятные еженедельные отчёты, так что вы всегда знаете, куда идут ваши деньги.»
